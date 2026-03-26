@@ -62,7 +62,7 @@ class CashuRedeemView extends HookWidget {
     useEffect(() {
       if (encodedToken != null && encodedToken!.isNotEmpty) {
         // Ensure the controller has the text before parsing
-        tokenController.text = encodedToken!;
+        tokenController.text = encodedToken;
         parseToken();
       }
       return null; // No cleanup needed
@@ -144,7 +144,7 @@ class CashuRedeemView extends HookWidget {
                       final data = await Clipboard.getData('text/plain');
 
                       if (data?.text != null) {
-                        tokenController.text = data!.text!;
+                        tokenController.text = data!.text;
                         parseToken();
                       }
                     },

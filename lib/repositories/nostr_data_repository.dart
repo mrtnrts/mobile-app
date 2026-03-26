@@ -1068,7 +1068,7 @@ class NostrDataRepository {
       },
       onDone: () {
         if (muteListEvent != null) {
-          muteModel = MuteModel.fromEvent(muteListEvent!);
+          muteModel = MuteModel.fromEvent(muteListEvent);
           mutesController.add(muteModel);
           nc.db.saveEvent(muteListEvent!);
         }

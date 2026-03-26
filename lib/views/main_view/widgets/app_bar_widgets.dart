@@ -292,7 +292,7 @@ class InboxTypes extends HookWidget {
           initialData: const [0, 0, 0],
           future: messagesCount(),
           builder: (context, snapshot) {
-            final counts = snapshot.data!;
+            final counts = snapshot.data;
 
             return PullDownButton(
               animationBuilder: (context, state, child) => child,

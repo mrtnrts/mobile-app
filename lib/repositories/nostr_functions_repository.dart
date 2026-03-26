@@ -97,7 +97,7 @@ class NostrFunctionsRepository {
 
     return users.values
         .map(
-          (e) => Metadata.fromEvent(e)!,
+          (e) => Metadata.fromEvent(e),
         )
         .toList();
   }

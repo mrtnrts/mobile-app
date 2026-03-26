@@ -459,7 +459,7 @@ class LogifyCubit extends Cubit<LogifyState> {
     Event? interestSetEvent;
     final interetags = <String>{};
 
-    metadataEvent = (await Event.genEvent(
+    metadataEvent = await Event.genEvent(
       kind: EventKind.METADATA,
       signer: currentSigner,
       tags: [],
@@ -474,9 +474,9 @@ class LogifyCubit extends Cubit<LogifyState> {
             banner: banner,
           )
           .toJson(),
-    ))!;
+    );
 
-    contactListEvent = (await Event.genEvent(
+    contactListEvent = await Event.genEvent(
       kind: EventKind.CONTACT_LIST,
       signer: currentSigner,
       tags: [
@@ -486,16 +486,16 @@ class LogifyCubit extends Cubit<LogifyState> {
           ['p', yakihonneHex],
       ],
       content: '',
-    ))!;
+    );
 
-    relaySetEvent = (await Event.genEvent(
+    relaySetEvent = await Event.genEvent(
       kind: EventKind.RELAY_LIST_METADATA,
       signer: currentSigner,
       tags: [
         for (final r in DEFAULT_BOOTSTRAP_RELAYS) ['r', r],
       ],
       content: '',
-    ))!;
+    );
 
     if (state.pubkeys.isNotEmpty) {
       final tags = <String>[];
@@ -666,7 +666,7 @@ class LogifyCubit extends Cubit<LogifyState> {
     late Event metadataEvent;
     late Event relaySetEvent;
 
-    metadataEvent = (await Event.genEvent(
+    metadataEvent = await Event.genEvent(
       kind: EventKind.METADATA,
       signer: currentSigner,
       tags: [],
@@ -681,16 +681,16 @@ class LogifyCubit extends Cubit<LogifyState> {
             banner: banner,
           )
           .toJson(),
-    ))!;
+    );
 
-    relaySetEvent = (await Event.genEvent(
+    relaySetEvent = await Event.genEvent(
       kind: EventKind.RELAY_LIST_METADATA,
       signer: currentSigner,
       tags: [
         for (final r in DEFAULT_BOOTSTRAP_RELAYS) ['r', r],
       ],
       content: '',
-    ))!;
+    );
 
     try {
       await Future.wait([

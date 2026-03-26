@@ -35,7 +35,7 @@ class LocalNotificationManager {
 
     await AwesomeNotifications().initialize(
       'resource://drawable/ic_notification',
-      [notificationChannel!],
+      [notificationChannel],
     );
 
     if (!isEnabled &&

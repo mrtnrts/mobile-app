@@ -403,7 +403,7 @@ class FlutterMentionsState extends State<FlutterMentions> {
     controller = AnnotationEditingController(data);
 
     if (widget.defaultText != null) {
-      controller!.text = widget.defaultText!;
+      controller!.text = widget.defaultText;
     }
 
     // setup a listener to figure out which suggestions to show based on the trigger

@@ -132,7 +132,7 @@ class _ClipboardPasteMentionTextFieldState
     try {
       final clipboardData = await Clipboard.getData(Clipboard.kTextPlain);
       if (clipboardData?.text != null) {
-        var text = clipboardData!.text!;
+        var text = clipboardData!.text;
 
         // ✅ Only clean pasted content, not existing text
         text = text.replaceAll('‡', ''); // block user pasting that char

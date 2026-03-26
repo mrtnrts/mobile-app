@@ -28,7 +28,7 @@ class _WalletQrCodeViewState extends State<WalletQrCodeView> with RouteAware {
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    final m = ModalRoute.of(context)!;
+    final m = ModalRoute.of(context);
 
     if (m is PageRoute) {
       routeObserver.subscribe(this, m);

@@ -96,7 +96,7 @@ class _ContentDashboardState extends State<ContentDashboard> {
 
   @override
   Widget build(BuildContext context) {
-    final style = Theme.of(context).textTheme.labelMedium!;
+    final style = Theme.of(context).textTheme.labelMedium;
 
     return BlocConsumer<DashboardContentCubit, DashboardContentState>(
       listener: (context, state) {

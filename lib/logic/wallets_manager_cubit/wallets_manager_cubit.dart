@@ -2140,21 +2140,21 @@ class WalletsManagerCubit extends Cubit<WalletsManagerState>
         Keychain.getPublicKey(nostrWalletConnectModel.secret),
       );
 
-      final encrypted = (await signer.encrypt04(
+      final encrypted = await signer.encrypt04(
         request,
         nostrWalletConnectModel.walletPubkey,
-      ))!;
+      );
 
       final tags = <List<String>>[
         <String>['p', nostrWalletConnectModel.walletPubkey],
       ];
 
-      final event = (await Event.genEvent(
+      final event = await Event.genEvent(
         kind: EventKind.NWC_REQUEST,
         tags: tags,
         content: encrypted,
         signer: signer,
-      ))!;
+      );
 
       return getNWCData(event, nostrWalletConnectModel);
     } else {
@@ -2189,10 +2189,10 @@ class WalletsManagerCubit extends Cubit<WalletsManagerState>
             Keychain.getPublicKey(nostrWalletConnectModel.secret),
           );
 
-          final encryptedData = (await signer.decrypt04(
+          final encryptedData = await signer.decrypt04(
             event.content,
             event.pubkey,
-          ))!;
+          );
 
           data = jsonDecode(encryptedData);
 

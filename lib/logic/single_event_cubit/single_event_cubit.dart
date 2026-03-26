@@ -65,7 +65,7 @@ class SingleEventCubit extends Cubit<SingleEventState> with LaterFunction {
     // Keep only the most recently accessed entries
     final keysToKeep = sortedIds.take(maxEntries).toSet();
 
-    final prunedCache = {for (final key in keysToKeep) key: state.events[key]!};
+    final prunedCache = {for (final key in keysToKeep) key: state.events[key]};
 
     // Clean up access times for removed entries
     _accessTimes.removeWhere((key, _) => !keysToKeep.contains(key));

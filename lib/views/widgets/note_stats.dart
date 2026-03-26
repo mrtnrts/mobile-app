@@ -2208,7 +2208,7 @@ class NoteReplyBox extends HookWidget {
                         vertical: kDefaultPadding / 4,
                       ),
                       child: getSecondChild(
-                        event: event!,
+                        event: event,
                         context: context,
                       ),
                     ),

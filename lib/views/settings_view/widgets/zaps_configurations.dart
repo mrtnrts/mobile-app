@@ -80,10 +80,10 @@ class ExternalWalletContainer extends StatelessWidget {
                   if (wallet.isEmpty) {
                     return const SizedBox.shrink();
                   } else {
-                    final title = wallets[wallet]!['name']!;
-                    final icon = wallets[wallet]!['icon']!;
+                    final title = wallets[wallet]!['name'];
+                    final icon = wallets[wallet]!['icon'];
                     return WalletContainer(
-                      title: title,
+                      title: headline6,
                       icon: icon,
                       isSelected: wallet == state.defaultExternalWallet,
                       onClicked: () {

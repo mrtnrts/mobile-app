@@ -403,7 +403,7 @@ class WalletOption extends StatelessWidget {
                 height: kDefaultPadding,
                 thickness: 0.5,
               ),
-              widget!
+              widget
             ],
           ],
         ),

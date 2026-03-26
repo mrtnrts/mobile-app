@@ -148,8 +148,8 @@ class _AppLanguageSection extends StatelessWidget {
       availableLocales.length,
       (index) {
         final localeEntry = availableLocales.entries.toList()[index];
-        final name = localeEntry.value['name']!;
-        final icon = localeEntry.value['icon']!;
+        final name = localeEntry.value['name'];
+        final icon = localeEntry.value['icon'];
         final isSelected = availableLocales[
                 LocaleSettings.currentLocale.languageCode]!['name']! ==
             name;
@@ -392,7 +392,7 @@ class _BuiltInServiceConfiguration extends StatelessWidget {
   Widget build(BuildContext context) {
     return BlocBuilder<LocalizationCubit, LocalizationState>(
       builder: (context, state) {
-        final service = state.translationServices.builtInService!;
+        final service = state.translationServices.builtInService;
         final showPlanSelector = service != TranslationsServices.wineTranslate;
         final showApiKeyField =
             service != TranslationsServices.libreTranslateFree;

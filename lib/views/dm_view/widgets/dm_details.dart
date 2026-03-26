@@ -873,7 +873,7 @@ class DmTextfieldBox extends StatelessWidget {
     try {
       final clipboardData = await Clipboard.getData(Clipboard.kTextPlain);
       if (clipboardData?.text != null && context.mounted) {
-        final text = clipboardData!.text!;
+        final text = clipboardData!.text;
         final selection = textEditingController.selection;
         final currentText = textEditingController.text;
 

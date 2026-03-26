@@ -452,7 +452,7 @@ class ContentRenderer extends HookWidget {
       return _unsupportedEventContainer(context, text, true, isNote: true);
     }
 
-    final note = model ?? DetailedNoteModel.fromEvent(event!);
+    final note = model ?? DetailedNoteModel.fromEvent(event);
 
     return MutedUserProvider(
       pubkey: note.pubkey,

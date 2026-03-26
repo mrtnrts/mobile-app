@@ -243,7 +243,7 @@ class InactiveMintsList extends HookWidget {
                       onTap: () {
                         YNavigator.pushPage(
                           context,
-                          (context) => MintDetails(mintInfo: mint.info!),
+                          (context) => MintDetails(mintInfo: mint.info),
                         );
                       },
                     );
@@ -369,7 +369,7 @@ class ActiveMintsList extends HookWidget {
           const SizedBox(height: kDefaultPadding / 3),
       itemBuilder: (context, index) {
         final wm = mints[index];
-        final mint = state.mints[wm]!;
+        final mint = state.mints[wm];
 
         return MintContainer(
           isAvailableInMintList: true,
@@ -454,7 +454,7 @@ class MintContainer extends StatelessWidget {
                         HapticFeedback.mediumImpact();
                         YNavigator.pushPage(
                           context,
-                          (context) => MintDetails(mintInfo: mintInfo!),
+                          (context) => MintDetails(mintInfo: mintInfo),
                         );
                       },
                       icon: FeatureIcons.informationRaw,
@@ -516,7 +516,7 @@ class MintContainer extends StatelessWidget {
                         HapticFeedback.mediumImpact();
                         YNavigator.pushPage(
                           context,
-                          (context) => MintDetails(mintInfo: mintInfo!),
+                          (context) => MintDetails(mintInfo: mintInfo),
                         );
                       },
                       title: context.t.info.capitalizeFirst(),

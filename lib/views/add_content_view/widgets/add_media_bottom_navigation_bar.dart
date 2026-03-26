@@ -408,7 +408,7 @@ class MediaDescription extends HookWidget {
                         .bodyMedium!
                         .copyWith(color: Theme.of(context).primaryColor),
                   ),
-                  style: Theme.of(context).textTheme.bodyMedium!,
+                  style: Theme.of(context).textTheme.bodyMedium,
                   decoration: InputDecoration(
                     hintText: context.t.writeSomething.capitalizeFirst(),
                     fillColor: Theme.of(context).scaffoldBackgroundColor,

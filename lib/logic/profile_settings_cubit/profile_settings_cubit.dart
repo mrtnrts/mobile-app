@@ -107,7 +107,7 @@ class ProfileSettingsCubit extends Cubit<ProfileSettingsState> {
 
         sendPointsActions(data);
 
-        nostrRepository.currentMetadata = Metadata.fromEvent(kind0Event)!;
+        nostrRepository.currentMetadata = Metadata.fromEvent(kind0Event);
         nostrRepository.setCurrentSignerState(currentSigner);
         metadataCubit.saveMetadata(nostrRepository.currentMetadata);
 

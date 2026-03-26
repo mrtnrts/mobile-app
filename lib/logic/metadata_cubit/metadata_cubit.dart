@@ -1455,7 +1455,7 @@ class MetadataCubit extends Cubit<MetadataState> with LaterFunction {
     // Keep only the most recently accessed entries
     final keysToKeep = sortedPubkeys.take(maxEntries).toSet();
     final prunedCache = {
-      for (final key in keysToKeep) key: state.metadataCache[key]!
+      for (final key in keysToKeep) key: state.metadataCache[key]
     };
 
     if (canSign()) {
@@ -1463,7 +1463,7 @@ class MetadataCubit extends Cubit<MetadataState> with LaterFunction {
 
       keysToKeep.add(pubkey);
       if (state.metadataCache[pubkey] != null) {
-        prunedCache[pubkey] = state.metadataCache[pubkey]!;
+        prunedCache[pubkey] = state.metadataCache[pubkey];
       }
     }
 

@@ -205,7 +205,7 @@ class LocalizationCubit extends Cubit<LocalizationState> {
     final lc = LocaleSettings.currentLocale.languageCode;
 
     if (state.translationServices.isUsingCustomService) {
-      final tServices = state.translationServices.customServiceName!;
+      final tServices = state.translationServices.customServiceName;
       final apiKey = state.translationServices.apiKeys[tServices];
       final url = state.translationServices.getCurrentCustomServiceUrl;
 
@@ -223,7 +223,7 @@ class LocalizationCubit extends Cubit<LocalizationState> {
         apiKey: apiKey,
       );
     } else {
-      final tServices = state.translationServices.builtInService!;
+      final tServices = state.translationServices.builtInService;
       final apiKey = state.translationServices.apiKeys[tServices.name];
       if (tServices != TranslationsServices.libreTranslateFree &&
           (apiKey == null || apiKey.isEmpty)) {

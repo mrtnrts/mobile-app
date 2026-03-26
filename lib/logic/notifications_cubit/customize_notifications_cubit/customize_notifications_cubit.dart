@@ -29,7 +29,7 @@ class CustomizeNotificationsCubit extends Cubit<CustomizeNotificationsState> {
   bool isUpdated = false;
 
   void init() {
-    final c = nostrRepository.currentAppCustomization!;
+    final c = nostrRepository.currentAppCustomization;
     if (!isClosed) {
       emit(
         state.copyWith(

@@ -532,7 +532,7 @@ class HttpFunctionsRepository {
         'sent_at': DateTime.now().toSecondsSinceEpoch(),
       });
 
-      final password = (await signer.encrypt44(content, pubkey))!;
+      final password = await signer.encrypt44(content, pubkey);
 
       final resp = await dio.post(
         'https://yakiai.yakihonne.com/api/v1/ai',
@@ -690,8 +690,8 @@ class HttpFunctionsRepository {
   }) async {
     try {
       final dio = await getDio();
-      final clientId = dotenv.env['CLIENT_ID']!;
-      final clientSecret = dotenv.env['CLIENT_SECRET']!;
+      final clientId = dotenv.env['CLIENT_ID'];
+      final clientSecret = dotenv.env['CLIENT_SECRET'];
       final basicAuth =
           'Basic ${base64Encode(utf8.encode('$clientId:$clientSecret'))}';
 

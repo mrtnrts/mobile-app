@@ -857,7 +857,7 @@ class DmsCubit extends Cubit<DmsState>
           }
         }
 
-        setGiftWrapOldestDateTime(newest!);
+        setGiftWrapOldestDateTime(newest);
       }
     }
 

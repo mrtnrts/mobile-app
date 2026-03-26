@@ -1106,8 +1106,8 @@ class MediaServersCubit extends Cubit<MediaServersState> {
       return current;
     }
 
-    final keyHex = dotenv.env['IMGPROXY_KEY']!;
-    final saltHex = dotenv.env['IMGPROXY_SALT']!;
+    final keyHex = dotenv.env['IMGPROXY_KEY'];
+    final saltHex = dotenv.env['IMGPROXY_SALT'];
 
     // Build the path first
     final path = useEncoded

@@ -295,10 +295,10 @@ class WriteNoteCubit extends Cubit<WriteNoteState> {
 
       if (scheduledPaid != null) {
         isSuccessful =
-            await submitEventScheduled(event: toBeSubmittedEvent!, relays: rs);
+            await submitEventScheduled(event: toBeSubmittedEvent, relays: rs);
       } else {
         isSuccessful = await NostrFunctionsRepository.sendEvent(
-          event: toBeSubmittedEvent!,
+          event: toBeSubmittedEvent,
           relays: rs,
           setProgress: true,
         );
@@ -345,7 +345,7 @@ class WriteNoteCubit extends Cubit<WriteNoteState> {
       relays: relays,
       event: event,
       dvmPubkey: DEFAULT_SCHEDULE_DVM_PUBKEY,
-      signer: currentSigner!,
+      signer: currentSigner,
     );
 
     if (giftWrap == null) {

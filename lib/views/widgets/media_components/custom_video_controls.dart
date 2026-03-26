@@ -120,7 +120,7 @@ class _CustomCupertinoControlsState extends State<CustomCupertinoControls>
                         0.0,
                         notifier.hideStuff ? barHeight * 0.8 : 0.0,
                       ),
-                      child: _buildSubtitles(chewieController.subtitle!),
+                      child: _buildSubtitles(chewieController.subtitle),
                     ),
                   _buildBottomBar(backgroundColor, iconColor, barHeight),
                 ],

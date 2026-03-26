@@ -23,7 +23,7 @@ class _GeneralQrCodeViewState extends State<GeneralQrCodeView> with RouteAware {
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    final m = ModalRoute.of(context)!;
+    final m = ModalRoute.of(context);
 
     if (m is PageRoute) {
       routeObserver.subscribe(this, m);

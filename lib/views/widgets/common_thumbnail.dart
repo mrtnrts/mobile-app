@@ -258,7 +258,7 @@ class CommonThumbnail extends StatelessWidget {
           return _buildPlaceholder(PlaceholderType.loading);
         }
 
-        final data = snapshot.data!;
+        final data = snapshot.data;
         if (data.success && data.data != null) {
           return _buildBlobImage(data.data!);
         }

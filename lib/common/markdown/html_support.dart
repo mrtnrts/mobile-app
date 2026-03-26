@@ -23,10 +23,10 @@ void htmlToMarkdown(h.Node? node, int deep, List<m.Node> mNodes) {
     }
     m.Element element;
     if (tag == MarkdownTag.img.name || tag == 'video') {
-      element = HtmlElement(tag!, children, node.text);
+      element = HtmlElement(tag, children, node.text);
       element.attributes.addAll(node.attributes.cast());
     } else {
-      element = HtmlElement(tag!, children, node.text);
+      element = HtmlElement(tag, children, node.text);
       element.attributes.addAll(node.attributes.cast());
     }
     mNodes.add(element);

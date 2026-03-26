@@ -36,7 +36,7 @@ class NotificationHelper {
         if (status == 1 && toRelays.contains(relay)) {
           if (unSendNotification != null) {
             final res = await NostrFunctionsRepository.sendEvent(
-              event: unSendNotification!,
+              event: unSendNotification,
               setProgress: false,
               relyOnUnsentEvents: false,
             );

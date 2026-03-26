@@ -205,7 +205,7 @@ class DashboardScheduledCubit extends Cubit<DashboardScheduledState> {
           relays: item.relays,
           event: event,
           dvmPubkey: DEFAULT_SCHEDULE_DVM_PUBKEY,
-          signer: currentSigner!,
+          signer: currentSigner,
         );
 
         if (giftWrap == null) {

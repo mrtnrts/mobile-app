@@ -82,7 +82,7 @@ class SearchView extends HookWidget {
         if (searchText.value != null && searchText.value!.isNotEmpty) {
           WidgetsBinding.instance.addPostFrameCallback(
             (timeStamp) {
-              searchTextEdittingController.text = searchText.value!;
+              searchTextEdittingController.text = searchText.value;
               searchCubit.getItemsBySearch(searchText.value);
             },
           );

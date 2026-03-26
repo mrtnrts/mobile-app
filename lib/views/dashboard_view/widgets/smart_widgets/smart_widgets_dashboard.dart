@@ -72,7 +72,7 @@ class _SmartWidgetsDashboardState extends State<SmartWidgetsDashboard> {
 
   @override
   Widget build(BuildContext context) {
-    final style = Theme.of(context).textTheme.labelMedium!;
+    final style = Theme.of(context).textTheme.labelMedium;
     final myWidgets = context.t.myWidgets.capitalizeFirst();
     final mySavedTool = context.t.mySavedTools.capitalizeFirst();
 

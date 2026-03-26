@@ -39,7 +39,7 @@ class CustomizeLeadingCubit extends Cubit<CustomizeLeadingState> {
       feedTypes[nostrRepository.getCommonFeedType(st.key)] = st.value;
     }
 
-    final c = nostrRepository.currentAppCustomization!;
+    final c = nostrRepository.currentAppCustomization;
 
     if (!isClosed) {
       emit(
